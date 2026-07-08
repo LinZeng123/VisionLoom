@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+token*
+*.sqlite
+*.db
+
+# Private data and generated outputs
+data/
+Data/
+images/
+outputs/
+saves/
+runs/
+logs/
+
+# Model checkpoints and large artifacts
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+
+# Medical image formats
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+*.png
+*.jpg
+*.jpeg
+

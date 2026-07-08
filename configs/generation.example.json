@@ -1,0 +1,11 @@
+{
+  "base_model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "adapter_path": "checkpoints/lora-adapter",
+  "image_root": "examples/images",
+  "input_json": "examples/synthetic_samples.json",
+  "output_jsonl": "outputs/draft_stage1.jsonl",
+  "decode_preset": "sample_low",
+  "max_new_tokens": 384,
+  "sample_candidates": 3
+}
+

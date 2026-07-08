@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vision-loom"
+version = "0.1.0"
+description = "Qwen-VL LoRA draft generation with retrieval-guided structured report refinement."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "accelerate",
+  "jieba",
+  "peft",
+  "pillow",
+  "qwen-vl-utils",
+  "rank-bm25",
+  "torch",
+  "transformers>=4.51.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,9 @@
+accelerate
+jieba
+peft
+pillow
+qwen-vl-utils
+rank-bm25
+torch
+transformers>=4.51.0
+

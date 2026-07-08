@@ -1,0 +1,14 @@
+[
+  {
+    "id": "demo-001",
+    "images": [
+      "demo_001_view_a.png",
+      "demo_001_view_b.png",
+      "demo_001_view_c.png"
+    ],
+    "instruction": "Return one structured JSON object from the provided images. Use only visible evidence.",
+    "input": "<image><image><image>",
+    "output": "{\"anatomy\": [\"target region\"], \"visible_findings\": [\"synthetic visible finding for demonstration only\"], \"possible_abnormal_regions\": [\"target region\"], \"image_quality\": \"synthetic image quality note\", \"uncertainty\": \"synthetic uncertainty note\", \"raw_description\": \"synthetic description for schema demonstration only\"}"
+  }
+]
+

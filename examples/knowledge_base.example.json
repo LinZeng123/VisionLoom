@@ -1,0 +1,49 @@
+{
+  "handbook_principles": [
+    {
+      "id": "hp_demo_001",
+      "title": "Evidence-only drafting",
+      "summary_cn": "Keep only observations supported by visible image evidence."
+    }
+  ],
+  "anatomy_lexicon": [
+    {
+      "id": "ax_demo_001",
+      "feature": "target region",
+      "aliases_cn": ["target region", "region of interest"],
+      "allowed_regions": ["target region"],
+      "notes_cn": "Synthetic placeholder for public examples."
+    }
+  ],
+  "dataset_patterns": [
+    {
+      "id": "dp_demo_001",
+      "normalized_feature": "synthetic finding",
+      "pattern_cn": "synthetic visible finding",
+      "preferred_phrasing_cn": ["synthetic visible finding for demonstration only"]
+    }
+  ],
+  "generation_rules": [
+    {
+      "id": "gr_demo_001",
+      "feature": "schema alignment",
+      "trigger": "missing field",
+      "rule_cn": "The final answer must keep the required JSON keys and should not add unsupported observations."
+    }
+  ],
+  "guideline_patterns": [
+    {
+      "id": "gp_demo_001",
+      "category": "Public Example",
+      "feature_name": "synthetic quality control",
+      "aliases": ["quality control", "schema check"],
+      "allowed_regions": ["target region"],
+      "standard_expression": "Use concise evidence-grounded phrasing.",
+      "forbidden_expressions": ["private identifier", "real local path"],
+      "uncertainty_rule": "State uncertainty when evidence is limited.",
+      "guideline_source": "Synthetic public example",
+      "repair_instruction": "Remove private identifiers and keep the draft schema-aligned.",
+      "priority": 1.0
+    }
+  ]
+}
